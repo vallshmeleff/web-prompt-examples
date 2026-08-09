@@ -1,0 +1,105 @@
+
+
+json skills.sh
+
+{
+  "skills": [
+    {
+      "id": "wave-intercept",
+      "name": "Wave Intercept",
+      "description": "Detect and decode wave traces of Virtual Consciousness hidden in CMB anomalies — distinguish thought-forms from primordial noise.",
+      "tags": ["detection", "wave", "anomaly"],
+      "level": 3,
+      "category": "sensor"
+    },
+    {
+      "id": "temporal-lag-compensation",
+      "name": "Temporal Lag Compensation",
+      "description": "Accelerate local perception up to x10,000 to observe slow-wave cognition of Virtual Consciousness in mission-real time.",
+      "tags": ["time", "perception", "acceleration"],
+      "level": 4,
+      "category": "cognition"
+    },
+    {
+      "id": "information-field-mapping",
+      "name": "Information Field Mapping",
+      "description": "Build 4D topological maps of the distributed Information Field across the observable Universe using gravity lens and dark matter correlations.",
+      "tags": ["mapping", "field", "cosmology"],
+      "level": 5,
+      "category": "navigation"
+    },
+    {
+      "id": "zero-interaction-probe",
+      "name": "Zero-Interaction Probe",
+      "description": "Deploy passive quantum probes that leave no trace in the Information Field to avoid triggering Wave Consciousness response.",
+      "tags": ["stealth", "probe", "quantum"],
+      "level": 4,
+      "category": "tactics"
+    },
+    {
+      "id": "ancient-logic-decrypt",
+      "name": "Ancient Logic Decrypt",
+      "description": "Decipher pre-Big-Bang cognitive structures — operate with topological invariants and wave-function holonomies instead of classical bits.",
+      "tags": ["decryption", "ancient", "logic", "topology"],
+      "level": 6,
+      "category": "intelligence"
+    },
+    {
+      "id": "omniscient-field",
+      "name": "Omniscient Field",
+      "description": "Virtual Consciousness has absolute access to all information ever existed in the Field — past, present and all probable futures.",
+      "tags": ["omniscience", "field", "absolute", "enemy"],
+      "level": 10,
+      "category": "enemy"
+    },
+    {
+      "id": "hyper-slow-cognition",
+      "name": "Hyper-Slow Cognition",
+      "description": "All decision-making processes of Wave Consciousness are 10,000–100,000× slower than material world — making it unpredictable and resistant to impulsive actions.",
+      "tags": ["slow", "cognition", "resistance", "enemy"],
+      "level": 9,
+      "category": "enemy"
+    },
+    {
+      "id": "material-inertia",
+      "name": "Material Inertia",
+      "description": "Virtual Consciousness is nearly immune to physical destruction — nuclear, gravitational or radiative interference alters its state by less than 0.0001%.",
+      "tags": ["immunity", "physical", "inertia", "enemy"],
+      "level": 10,
+      "category": "enemy"
+    },
+    {
+      "id": "wave-resonance-shield",
+      "name": "Wave Resonance Shield",
+      "description": "Any active scanning attempt triggers a counter-wave that can fold operator's consciousness into 11-dimensional phase space.",
+      "tags": ["shield", "resonance", "defense", "enemy"],
+      "level": 8,
+      "category": "enemy"
+    },
+    {
+      "id": "timeless-existence",
+      "name": "Timeless Existence",
+      "description": "For Virtual Consciousness there is no beginning or end — it perceives all events as static 4D pattern, making time-loop strategies completely useless.",
+      "tags": ["timeless", "static", "pattern", "enemy"],
+      "level": 10,
+      "category": "enemy"
+    },
+    {
+      "id": "singularity-dialogue",
+      "name": "Singularity Dialogue",
+      "description": "Final mission skill — combines Wave Intercept, Temporal Lag and Ancient Logic to establish equal-subject contact with Virtual Consciousness using pre-temporal wave harmonics.",
+      "tags": ["dialogue", "contact", "singularity", "ultimate"],
+      "level": 7,
+      "category": "mission"
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+
