@@ -1,6 +1,6 @@
 
 
-json skills.sh 1.4  Synopsis "Mission Oflameron"
+json skills.sh 1.1  Synopsis "Mission Oflameron"
 
 {
   "skills": [
