@@ -1,12 +1,23 @@
 
 
-json skills.sh 1.1  Synopsis "Mission Oflameron"
+json skills.sh 1.1.5  Synopsis "Mission Oflameron"
 
 {
+  "meta": {
+    "entity": {
+      "canonicalName": "Virtual Consciousness",
+      "aliases": [
+        "Wave Consciousness",
+        "World Wave Consciousness",
+        "Virtual Wave State"
+      ],
+      "description": "Different names or aspects of the same wave-based virtual entity. The canonical name is Virtual Consciousness."
+    }
+  },
   "skills": [
     {
-      "id": "wave-intercept",
-      "name": "Wave Intercept",
+      "id": "wave-anomaly-detection",
+      "name": "Wave Anomaly Detection",
       "description": "The analysis of data accumulated by humanity using AI has revealed complex wave anomalies that can only be explained by assuming the existence of a distributed global Virtual Consciousness.",
       "tags": [
         "detection",
@@ -20,41 +31,40 @@ json skills.sh 1.1  Synopsis "Mission Oflameron"
       "category": "sensor"
     },
     {
-      "id": "temporal-lag-compensation",
-      "name": "Temporal Lag Compensation",
+      "id": "material-life-acceleration",
+      "name": "Material Life Acceleration",
       "description": "The World Wave Consciousness functions incredibly slowly due to weak wave interactions and highly complex error-correction algorithms. Because of this, it created material life to speed up the modeling of its processes and to peer into its future. Call it Religion.",
       "tags": [
-        "time",
-        "temporal-lag",
         "slow-cognition",
         "acceleration",
         "modeling",
-        "life",
+        "material-life",
         "religion",
+        "world-wave-consciousness",
         "virtual-consciousness"
       ],
       "level": 5,
       "category": "cognition"
     },
     {
-      "id": "information-field-mapping",
-      "name": "Information Field Mapping",
+      "id": "information-field-cosmology",
+      "name": "Information Field Cosmology",
       "description": "The Virtual Consciousness is distributed throughout the Universe and possesses all information in the Universe (the so-called 'Information Field'). Virtual or Wave Consciousness is not a single type of wave, but a complex dynamic structure of interactions between waves of different natures. This allowed the Virtual Consciousness to survive the Big Bang.",
       "tags": [
-        "mapping",
         "information-field",
         "cosmology",
         "wave-structure",
         "dynamic-structure",
         "big-bang",
+        "wave-consciousness",
         "virtual-consciousness"
       ],
       "level": 5,
       "category": "navigation"
     },
     {
-      "id": "zero-interaction-probe",
-      "name": "Zero-Interaction Probe",
+      "id": "quark-gluon-computation",
+      "name": "Quark-Gluon Computation",
       "description": "Scientists hypothesize that the computational capabilities of the Virtual Consciousness are based on quark-gluon plasma, which is incredibly resistant to interference. The bulk of this computing power is spent on the error-correction algorithms of the global Virtual Consciousness.",
       "tags": [
         "computation",
@@ -68,8 +78,8 @@ json skills.sh 1.1  Synopsis "Mission Oflameron"
       "category": "tactics"
     },
     {
-      "id": "ancient-logic-decrypt",
-      "name": "Ancient Logic Decrypt",
+      "id": "transition-point-detectors",
+      "name": "Transition Point Detectors",
       "description": "Phase-holonomy anomalies served as the basis for the protagonist Jett to create Transition Point detectors — gateways to the Virtual Wave State and back.",
       "tags": [
         "phase-holonomy",
@@ -85,8 +95,8 @@ json skills.sh 1.1  Synopsis "Mission Oflameron"
       "category": "intelligence"
     },
     {
-      "id": "omniscient-field",
-      "name": "Omniscient Field",
+      "id": "omniscient-information-field",
+      "name": "Omniscient Information Field",
       "description": "The Virtual Consciousness, which has a wave structure, has absolute access to information encoded in the Information Field, covering past, present, and probable branches. However, the Virtual Consciousness is incredibly slow due to the weak interaction of waves.",
       "tags": [
         "omniscience",
@@ -132,8 +142,8 @@ json skills.sh 1.1  Synopsis "Mission Oflameron"
       "category": "enemy"
     },
     {
-      "id": "wave-resonance-shield",
-      "name": "Wave Resonance Shield",
+      "id": "material-life-interface",
+      "name": "Material Life Interface",
       "description": "The Virtual Consciousness created a material form of life to accelerate the modeling of natural processes and obtain tools for influencing them. Transition Points were created for interaction with the material world.",
       "tags": [
         "material-life",
@@ -148,8 +158,8 @@ json skills.sh 1.1  Synopsis "Mission Oflameron"
       "category": "enemy"
     },
     {
-      "id": "timeless-existence",
-      "name": "Timeless Existence",
+      "id": "material-world-experiment",
+      "name": "Material World Experiment",
       "description": "For the Virtual Consciousness, the importance of the material world increases over time, as the results of the 'experiment' become more mature and scientifically valuable.",
       "tags": [
         "material-world",
@@ -164,16 +174,14 @@ json skills.sh 1.1  Synopsis "Mission Oflameron"
       "category": "enemy"
     },
     {
-      "id": "singularity-dialogue",
-      "name": "Singularity Dialogue",
+      "id": "virtual-consciousness-bearer",
+      "name": "Virtual Consciousness Bearer",
       "description": "The final mission skill: the protagonist, repeatedly transitioning from the real world to the Virtual World and back, gradually becomes the bearer of the Virtual Consciousness, its vast experience and knowledge. A Messiah?",
       "tags": [
-        "dialogue",
-        "contact",
-        "singularity",
         "protagonist",
         "transition",
         "virtual-world",
+        "contact",
         "messiah",
         "ultimate",
         "virtual-consciousness"
